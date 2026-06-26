@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chicken Bookmark Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    padding-top:70px;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+nav{
+    background:#555;
+    text-align:center;
+    padding:15px;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    padding:10px 20px;
+    background:#777;
+    border-radius:5px;
+    display:inline-block;
+}
+
+nav a:hover{
+    background:#999;
+}
+
+section{
+    padding:40px;
+    min-height:100vh;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+img{
+    height:auto;
+}
+
+
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#333;
+    color:white;
+}
+
+.website-link{
+    background:#4CAF50;
+    color:white;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius:6px;
+    display:inline-block;
+    transition:0.3s;
+}
+
+.website-link:hover{
+    background:#45a049;
+}
+
+	*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#f8f9fa,#dfe9f3);
+    padding-top:80px;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#ff9800,#ff5722);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.2);
+    animation:floatHeader 4s ease-in-out infinite;
+}
+
+header h1{
+    font-size:2.5rem;
+    text-shadow:2px 2px 10px rgba(0,0,0,.3);
+}
+
+@keyframes floatHeader{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-5px);}
+}
+
+/* NAVIGATION */
+nav{
+    background:rgba(51,51,51,.9);
+    backdrop-filter:blur(10px);
+    text-align:center;
+    padding:15px;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:1000;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+    padding:12px 22px;
+    border-radius:50px;
+    display:inline-block;
+    transition:all .4s ease;
+    background:rgba(255,255,255,.15);
+}
+
+nav a:hover{
+    background:#ff9800;
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 5px 15px rgba(255,152,0,.5);
+}
+
+/* SECTION */
+section{
+    padding:50px 40px;
+    min-height:100vh;
+    animation:fadeIn 1s ease;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,.8);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    transition:.4s;
+    animation:slideUp 1s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.2);
+}
+
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* IMAGES */
+img{
+    max-width:100%;
+    height:auto;
+    transition:.5s;
+}
+
+img:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.video{
+    width:100%;
+    height:auto;
+    display:block;
+    margin:0 auto;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+/* PC / Laptop */
+@media (min-width:1024px){
+    .video{
+        width:100%;
+        max-width:1280px;
+        aspect-ratio:16/9;
+    }
+}
+
+/* BUTTONS */
+.website-link,
+a[href="#top"]{
+    background:linear-gradient(135deg,#4CAF50,#2e7d32);
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:50px;
+    display:inline-block;
+    transition:.4s;
+    margin-top:10px;
+}
+
+.website-link:hover,
+a[href="#top"]:hover{
+    transform:translateY(-4px);
+    box-shadow:0 8px 20px rgba(76,175,80,.4);
+}
+
+/* LIST ITEMS */
+ul li{
+    transition:.3s;
+}
+
+ul li:hover{
+    transform:translateX(10px);
+    color:#ff5722;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:linear-gradient(135deg,#333,#111);
+    color:white;
+    font-size:16px;
+    letter-spacing:1px;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ddd;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff9800;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#ff5722;
+}
+
+#Image .card{
+    text-align:center;
+}
+
+#Image img{
+    display:block;
+    margin:0 auto;
+}
+
+body{
+    background-image:url('https://poultrymanual.com/wp-content/uploads/2018/04/chicken-breeds-768x540.jpg');
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+@media (max-width: 600px){
+    body{
+        background-image:url('https://poultrymanual.com/wp-content/uploads/2018/04/chicken-breeds-768x540.jpg');
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1200px){
+    body{
+        background-image:url('https://poultrymanual.com/wp-content/uploads/2018/04/chicken-breeds-768x540.jpg');
+    }
+}
+
+.comment-box{
+    margin-top:20px;
+}
+
+.comment-box input,
+.comment-box textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.comment-box button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.comment{
+    display:flex;
+    gap:15px;
+    background:#fff;
+    padding:15px;
+    margin-top:15px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.comment img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.comment-content{
+    flex:1;
+}
+
+.mini-player{
+    position:absolute;
+    left:10px;
+    top:50%;
+    transform:translateY(-50%);
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.mini-player button{
+    border:none;
+    background:#ff9800;
+    color:white;
+    padding:8px 12px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#song-title{
+    color:white;
+    font-weight:bold;
+}
+
+</style>
+</head>
+<body>
+
+<!-- BOOKMARK TARGET -->
+<a id="top"></a>
+
+<header>
+    <h1>Collections ni Abay Recmar</h1>
+</header>
+
+<nav>
+
+	<div class="mini-player">
+    <button onclick="prevTrack()">⏮</button>
+
+    <span id="song-title">Song 1</span>
+
+    <button onclick="togglePlay()" id="playBtn">▶</button>
+
+    <button onclick="nextTrack()">⏭</button>
+</div>
+	
+	 <a href="#Image">Recmar</a>
+    <a href="#chicken-map">Chickens</a>
+    <a href="#video">Video</a>
+    <a href="#details">Details</a>
+	<a href="#comments">Comments</a>
+</nav>
+<hr> <br>
+
+<!-- CHICKENS -->
+<section id="Image">
+    <div class="card">
+
+       <h1 style="text-align:center;">Featured Chicken</h1>   
+		
+
+        <!-- IMAGE LINK -->
+        <a href="https://lanastenner.com/wp-content/uploads/2022/03/Chicken-Blog-Post-Cover-1080-%C3%97-1920-px-1080x675.png" target="_blank">
+            <img src="https://lanastenner.com/wp-content/uploads/2022/03/Chicken-Blog-Post-Cover-1080-%C3%97-1920-px-1080x675.png"
+                 alt="Welsummer Chicken"
+                     style="width:80%;height:auto;border-radius:10px;display:block;">
+        </a>
+
+        <p style="text-align:center;">Click the chicken image above to open a larger version.</p>
+
+        <br>
+        <a href="#top">⬆ Back to Top</a>
+
+    </div>
+</section>
+
+		
+    <!-- IMAGE MAP -->
+		
+		
+  <section id="chicken-map">
+    <div class="card">
+
+        <h1>Chicken Image Map</h1>
+		
+
+    <img src="chicken.jpg" usemap="#image-map" alt="Chicken Map" width="1400">
+
+	<map name="image-map">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Welsummer-225x300.jpg" coords="175,1544,202,1535,221,1563,251,1587,267,1603,310,1598,331,1560,347,1529,375,1542,378,1584,362,1629,339,1655,312,1678,290,1694,266,1716,245,1740,177,1575,191,1597,202,1632,211,1659,176,1624,191,1560,253,1708" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Wyandotte-300x256.jpg" coords="556,1519,579,1533,610,1556,639,1586,656,1593,678,1563,699,1537,712,1532,723,1559,727,1594,734,1631,722,1663,714,1684,705,1704,680,1720,669,1727,643,1735,627,1735,613,1704,587,1682,576,1655,570,1606,556,1566,547,1545,547,1526" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Cornish-Cross-Rock-240x300.jpg" coords="1045,1500,1067,1519,1052,1552,1053,1586,1024,1632,1005,1642,1010,1680,1031,1718,1058,1727,1022,1735,988,1723,965,1719,935,1720,924,1719,923,1682,914,1662,900,1636,891,1598,895,1559,931,1538,993,1518,1023,1514" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Red-Broiler-300x200.jpg" coords="1183,1514,1206,1517,1236,1541,1252,1570,1275,1590,1304,1593,1327,1597,1357,1568,1380,1562,1380,1594,1373,1638,1361,1673,1372,1697,1389,1718,1383,1735,1302,1686,1268,1682,1244,1682,1221,1700,1198,1707,1176,1703,1220,1648,1215,1621,1204,1591,1193,1557,1174,1538" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Silkie-300x216.jpg" coords="143,1233,192,1236,215,1270,259,1288,301,1298,339,1308,373,1315,392,1332,396,1368,382,1406,348,1422,313,1429,270,1430,226,1418,202,1408,179,1317,155,1294,128,1279,131,1259" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Rhode-Island-Red-248x300.jpg" coords="545,1227,590,1271,642,1272,671,1255,686,1210,709,1179,734,1257,735,1298,742,1335,715,1350,675,1386,661,1397,697,1426,677,1443,655,1441,632,1409,608,1403,582,1390,557,1376,548,1336,530,1289,526,1261,519,1242" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Polish-300x238.jpg" coords="853,1198,914,1192,938,1225,955,1257,988,1257,1020,1266,1035,1222,1048,1189,1080,1214,1091,1264,1095,1305,1098,1359,1072,1395,1049,1416,1033,1428,973,1438,942,1433,914,1411,900,1359,883,1305,867,1279,841,1276,826,1245,828,1230" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Sussex-213x300.jpg" coords="1261,1172,1284,1170,1292,1208,1273,1234,1274,1263,1284,1274,1314,1259,1335,1263,1348,1272,1331,1332,1318,1359,1305,1395,1292,1419,1265,1423,1228,1419,1216,1414,1254,1389,1257,1369,1224,1351,1209,1323,1205,1280,1221,1244,1238,1213,1253,1194" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Jersey-Giant-300x226.jpg" coords="203,858,230,864,241,912,260,923,302,906,346,889,373,895,386,945,375,990,322,1016,317,1032,278,1055,274,1081,241,1089,246,1052,230,1025,195,1006,173,982,180,930,189,887,179,869" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Leghorn-244x300.jpg" coords="525,888,567,917,602,940,624,915,639,873,647,849,671,845,689,903,695,957,678,998,640,1033,631,1046,631,1097,595,1097,606,1062,589,1040,559,1029,536,994,517,961,506,933,508,907" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Maran-300x214.jpg" coords="804,869,853,876,927,876,974,881,1039,892,1076,896,1084,919,1027,936,981,959,938,995,908,1009,891,1036,929,1075,897,1079,878,1071,851,1017,813,995,795,967,791,898" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Orpington-300x200.jpg" coords="1153,881,1190,881,1231,888,1255,902,1291,902,1322,898,1356,908,1386,936,1405,978,1407,995,1376,1012,1330,1041,1300,1059,1262,1077,1235,1079,1190,1027,1170,984,1162,952,1152,912" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Brahma-289x300.jpg" coords="244,498,270,511,278,550,287,584,317,574,351,587,389,607,369,638,358,669,346,714,336,743,324,762,294,763,255,755,245,751,265,716,232,695,217,657,203,633,207,599,232,555,233,535,230,506" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Cochin-300x300.jpg" coords="514,521,553,530,589,539,618,549,656,550,690,555,726,577,735,604,741,635,730,676,716,703,712,724,690,750,659,760,613,754,568,739,537,731,518,729,517,688,498,646,502,603,510,558" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Cream-Legbar-300x246.jpg" coords="825,531,879,554,894,583,923,589,963,573,982,534,993,508,1014,528,1024,577,1030,614,1010,661,984,687,967,714,977,756,1014,764,961,777,916,774,895,769,902,712,878,660,847,611,832,578,825,561" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Easter-Egger-300x205.jpg" coords="1148,536,1182,530,1215,561,1236,597,1265,618,1315,623,1350,627,1386,627,1391,649,1377,683,1344,707,1325,733,1296,758,1263,774,1246,766,1254,712,1216,675,1190,642,1167,592,1143,553" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Ameraucana-296x300.jpg" coords="256,186,212,199,204,231,192,291,188,321,199,349,244,370,265,399,260,429,294,436,314,391,328,355,331,329,284,280,265,247" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Araucana-300x200.jpg" coords="664,198,618,213,598,241,580,264,561,272,537,283,520,292,500,304,490,327,488,349,499,370,523,378,542,390,554,403,565,421,576,433,606,435,621,428,583,399,608,379,655,342,670,330,675,213" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Astralorp-200x300.jpg" coords="828,185,857,189,889,201,898,225,938,220,981,193,1005,197,1056,224,1056,276,1029,326,1007,364,980,386,947,414,900,426,872,417,871,375,841,349,821,300,814,261,818,220,815,198" shape="poly">
+    <area target="" alt="" title="" href="https://lanastenner.com/wp-content/uploads/2022/02/Barred-Plymouth-Rock-300x300.jpg" coords="1168,209,1212,236,1239,251,1286,254,1323,229,1356,213,1386,220,1371,258,1357,280,1358,320,1344,349,1297,371,1284,380,1304,413,1299,428,1263,433,1239,372,1200,335,1183,319,1171,287,1152,254,1148,239,1149,225" shape="poly">
+</map>
+
+
+        <p>Click different chickens in the image map to view their images.</p>
+
+        <br>
+
+        <!-- BOOKMARK LINK -->
+        <a href="#top">⬆ Back to Top</a>
+
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+    <div class="card">
+        <h2>Recmar Video</h2>
+
+    <video class="video" controls autoplay loop muted>
+    <source src="recmar.mp4" type="video/mp4">
+    Your browser does not support video.
+	</video>
+
+        <p>Tortoryal <strong>How to spot manok</strong> with bay recmar.</p>
+
+        <br>
+        <a href="#top">⬆ Back to Top</a>
+    </div>
+</section>
+
+<!-- DETAILS -->
+<section id="details">
+    <div class="card">
+        <h2>Chicken Details</h2>
+
+        <p>
+            Chickens are domesticated birds raised for eggs, meat, and breeding.
+            Different breeds have unique characteristics, colors, and purposes.
+        </p>
+			<br> <br>
+
+        <ul>
+    <li><strong>Ameraucana:</strong> Lays blue eggs; features fluffy face muffs and beards; sweet and calm temperament.</li>	<br>
+
+    <li><strong>Araucana:</strong> Lays blue eggs; distinct rumpless breed (no tail) with unique ear tufts.</li><br>
+
+    <li><strong>Australorp:</strong> Exceptional layer of large brown eggs; features iridescent black plumage; docile and hardy.</li><br>
+
+    <li><strong>Barred Plymouth Rock:</strong> Heritage breed with black-and-white striped feathers; reliable layer of brown eggs; calm temperament.</li><br>
+
+    <li><strong>Brahma:</strong> Massive size with feathered legs and feet; known as the "King of All Poultry"; exceptionally gentle and quiet.</li><br>
+
+    <li><strong>Cochin:</strong> Heavily feathered, round appearance with feathered feet; highly docile; known for being excellent, broody mothers.</li><br>
+
+    <li><strong>Cream Legbar:</strong> Crested breed; active and excellent forager; lays light blue to teal eggs.</li><br>
+
+    <li><strong>Easter Egger:</strong> Popular hybrid bird; carries the blue-egg gene to lay blue, green, olive, or pinkish eggs.</li><br>
+
+    <li><strong>Jersey Giant:</strong> The largest purebred chicken breed; slow-growing, robust, and calm.</li><br>
+
+    <li><strong>Leghorn:</strong> High-volume producer of white eggs; lightweight, highly active, and efficient eater.</li><br>
+
+    <li><strong>Maran:</strong> Famous for laying very dark, chocolate-brown eggs; generally calm and hardy.</li><br>
+
+    <li><strong>Orpington:</strong> Large, heavily fluffed body; famously friendly and docile; reliable layer of light brown eggs.</li><br>
+
+    <li><strong>Silkie:</strong> Features unique, fur-like feathers, black skin, black bones, and five toes; sweet-natured and cannot fly.</li><br>
+
+    <li><strong>Rhode Island Red:</strong> Incredibly productive and hardy layer of brown eggs; independent and highly adaptable.</li><br>
+
+    <li><strong>Polish:</strong> Features a distinct, large "pom-pom" crest of feathers on its head; ornamental breed that is easily startled.</li><br>
+
+    <li><strong>Sussex:</strong> Alert, curious, and easily tamed; traditional British dual-purpose breed for meat and eggs.</li><br>
+
+    <li><strong>Welsummer:</strong> Lays dark, speckled terra-cotta brown eggs; active and intelligent forager.</li><br>
+
+    <li><strong>Wyandotte:</strong> Heavy-bodied with striking laced feather patterns; cold-hardy with a small rose comb; lays brown eggs.</li><br>
+
+    <li><strong>Cornish Cross Rock:</strong> Standard commercial meat breed; engineered for extremely rapid growth (ready in 6 to 8 weeks).</li><br>
+
+    <li><strong>Red Broiler:</strong> Pasture-appropriate meat breed; grows slower and ranges more actively than the Cornish Cross.</li><br>
+</ul>
+	
+        <br>
+        <a href="#top">⬆ Back to Top</a>
+		<a href="https://lanastenner.com/best-chicken-breed/" target="_blank" class="website-link">
+    Open support Website
+</a>
+    </div>
+</section>
+
+<section id="comments">
+    <div class="card">
+        <h2>Comments</h2>
+
+        <div class="comment-box">
+            <input type="text" id="name" placeholder="Your Name">
+
+            <input type="text" id="profile"
+                   placeholder="Profile Picture URL">
+
+            <textarea id="commentText"
+                      placeholder="Write a comment..."
+                      rows="4"></textarea>
+
+            <button onclick="addComment()">Post Comment</button>
+        </div>
+
+        <div id="commentList">
+
+            <div class="comment">
+                <img src="https://i.pinimg.com/736x/15/12/3e/15123e5705f017bc3b74ede3680c608d.jpg">
+                <div class="comment-content">
+                    <strong>Jerecho Tabud</strong>
+                    <p>Pila ang isa?!</p>
+                </div>
+            </div>
+
+            <div class="comment">
+                <img src="https://i.pinimg.com/736x/15/12/3e/15123e5705f017bc3b74ede3680c608d.jpg">
+                <div class="comment-content">
+                    <strong>Danrey Saligumba</strong>
+                    <p>Swap guitar</p>
+                </div>
+            </div>
+			
+			 <div class="comment">
+                <img src="https://i.pravatar.cc/150?img=2">
+                <div class="comment-content">
+                    <strong>Justin Maderse</strong>
+                    <p>Maayong condition ana?</p>
+                </div>
+            </div>
+			
+			 <div class="comment">
+                <img src="https://mail.google.com/mail/u/0?ui=2&ik=db6ae09643&attid=0.3&permmsgid=msg-f:1868956029228367021&th=19efdd9b3efb3cad&view=att&disp=safe&realattid=19efdd90231da1134d91&zw">
+                <div class="comment-content">
+                    <strong>James will Teves</strong>
+                    <p>peke scam</p>
+                </div>
+            </div>
+			
+			 <div class="comment">
+                <img src="https://www.facebook.com/photo.php?fbid=900865429380190&set=a.121007684032639&type=3&mibextid=rS40aB7S9Ucbxw6v">
+                <div class="comment-content">
+                    <strong>Ramon jr. makabudbud</strong>
+                    <p>Pakyaw pila?</p>
+                </div>
+            </div>
+			
+			
+			 <div class="comment">
+                <img src="https://mail.google.com/mail/u/0?ui=2&ik=db6ae09643&attid=0.4&permmsgid=msg-f:1868956029228367021&th=19efdd9b3efb3cad&view=att&disp=safe&realattid=19efdd90231da3b7b5c4&zw">
+                <div class="comment-content">
+                    <strong>Ivan Latoza</strong>
+                    <p>Swap longnik</p>
+                </div>
+            </div>
+			
+			<div class="comment">
+                <img src="https://mail.google.com/mail/u/0?ui=2&ik=db6ae09643&attid=0.2&permmsgid=msg-f:1868956772062567775&th=19efde4833599d5f&view=att&disp=safe&realattid=19efde40431dba9de761&zw">
+                <div class="comment-content">
+                    <strong>Jay-ar Espina</strong>
+                    <p>Hangyo boss!</p>
+                </div>
+            </div>
+			
+			<div class="comment">
+                <img src="https://mail.google.com/mail/u/0?ui=2&ik=db6ae09643&attid=0.1&permmsgid=msg-f:1868956772062567775&th=19efde4833599d5f&view=att&disp=safe&realattid=19efde40431db8daf742&zw">
+                <div class="comment-content">
+                    <strong>Scott michael Legado</strong>
+                    <p>Halang-halang nana!</p>
+                </div>
+            </div>
+
+        </div>
+
+        <br>
+        <a href="#top">⬆ Back to Top</a>
+    </div>
+</section>
+<footer>
+    ©Collection ni Abay Recmar			<br>please contact bonsoy
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/image-map-resizer@1.0.10/js/imageMapResizer.min.js"></script>
+
+<script>
+window.onload = function() {
+    imageMapResize();
+};
+</script>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.style.opacity='1';
+            entry.target.style.transform='translateY(0)';
+        }
+    });
+});
+
+cards.forEach(card=>{
+    card.style.opacity='0';
+    card.style.transform='translateY(50px)';
+    card.style.transition='all 0.8s ease';
+    observer.observe(card);
+});
+</script>
+
+<script>
+const video = document.querySelector('.video');
+
+const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            video.play();
+        } else {
+            video.pause();
+        }
+    });
+}, {
+    threshold: 0.5
+});
+
+videoObserver.observe(document.getElementById('video'));
+</script>
+
+<script>
+function addComment(){
+
+    let name = document.getElementById("name").value;
+    let profile = document.getElementById("profile").value;
+    let comment = document.getElementById("commentText").value;
+
+    if(name === "" || comment === ""){
+        alert("Please enter your name and comment.");
+        return;
+    }
+
+    if(profile === ""){
+        profile = "https://i.pravatar.cc/150";
+    }
+
+    let commentBox = document.createElement("div");
+    commentBox.className = "comment";
+
+    commentBox.innerHTML = `
+        <img src="${profile}">
+        <div class="comment-content">
+            <strong>${name}</strong>
+            <p>${comment}</p>
+        </div>
+    `;
+
+    document.getElementById("commentList")
+            .prepend(commentBox);
+
+    document.getElementById("name").value = "";
+    document.getElementById("profile").value = "";
+    document.getElementById("commentText").value = "";
+}
+</script>
+
+<script>
+
+const tracks = [
+{
+    title:"Song 1",
+    src:"music/Happy.mp3"
+},
+{
+    title:"Song 2",
+    src:"music/song2.mp3"
+},
+{
+    title:"Song 3",
+    src:"music/song3.mp3"
+}
+];
+
+const audio = new Audio();
+
+let currentTrack = 0;
+let playing = false;
+
+function loadTrack(index){
+
+    currentTrack = index;
+
+    audio.src = tracks[index].src;
+
+    document.getElementById("song-title").innerHTML =
+    tracks[index].title;
+}
+
+function togglePlay(){
+
+    if(playing){
+
+        audio.pause();
+
+        playing = false;
+
+        document.getElementById("playBtn").innerHTML = "▶";
+
+    }else{
+
+        audio.play();
+
+        playing = true;
+
+        document.getElementById("playBtn").innerHTML = "⏸";
+    }
+}
+
+function nextTrack(){
+
+    currentTrack++;
+
+    if(currentTrack >= tracks.length){
+        currentTrack = 0;
+    }
+
+    loadTrack(currentTrack);
+
+    if(playing){
+        audio.play();
+    }
+}
+
+function prevTrack(){
+
+    currentTrack--;
+
+    if(currentTrack < 0){
+        currentTrack = tracks.length - 1;
+    }
+
+    loadTrack(currentTrack);
+
+    if(playing){
+        audio.play();
+    }
+}
+
+audio.addEventListener("ended", nextTrack);
+
+loadTrack(0);
+
+</script>
+</body>
+</html>
